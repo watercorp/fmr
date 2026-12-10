@@ -59,7 +59,7 @@ func (ti TaskListItem) Equal(ti2 TaskListItem, matchChecked bool) bool {
 }
 
 // Define task list item match
-var taskListItemMatch = regexp.MustCompile(`(\s*)- \[([ |X])\] (.+)`)
+var taskListItemMatch = regexp.MustCompile(`^(\s*)- \[([ |X])\] (.+)`)
 
 func MatchTaskListItem(line string) (*TaskListItem, error) {
 	// Initialize the checked varible

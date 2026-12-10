@@ -294,6 +294,8 @@ func TestMd_MatchTaskListItem(t *testing.T) {
 		"- [] Step 1",
 		"- Step 1",
 		"",
+		"Step 1 - [ ] Setting",
+		"Step 1 - [X] Setting",
 	}
 
 	// Loop through each test case
